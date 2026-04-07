@@ -1,0 +1,15 @@
+# Environment variables — KHÔNG bao giờ commit file này
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
